@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-site="farm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<!-- Open Graph / Twitter: this site reaches growers as a pasted link in a chat
+     app as often as through a search, and a link with no card is a link nobody
+     opens. Everything here that depends on the language — the title, the
+     description, the canonical address, the hreflang pair and the card's text
+     and URLs — is written at the marker below by the build, in the language
+     being built (langHead in vite.config.js), so a crawler that runs no JS reads
+     the page's own language. The text lives in src/lib/meta.js. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oran">
+<meta name="twitter:card" content="summary_large_image">
+<title>Oran — autonomous field work, sold by the hectare</title>
+<meta name="description" content="Driverless electric machines plough, drill, spray and weed arable fields in Vojvodina, day and night, with subscriber service guaranteed — weather is the only excuse.">
+<link rel="canonical" href="https://oran.farm/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://oran.farm/">
+<meta property="og:title" content="Oran — autonomous field work, sold by the hectare">
+<meta property="og:description" content="Driverless electric machines plough, drill, spray and weed arable fields in Vojvodina, day and night, with subscriber service guaranteed — weather is the only excuse.">
+<meta property="og:image" content="https://oran.farm/assets/brand/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The platform ploughing stubble on duals at dusk (AI-generated visualization)">
+<!-- The palette is decided before the first paint: a reader who pinned a theme
+     against their system setting would otherwise see one frame of the wrong one.
+     Mirrors themeSnippet in lib/theme.js — change both together. -->
+<script>(function(){try{var m=localStorage.getItem('cw-theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m);}catch(e){}})();</script>
+<!-- The public notices on the first screen (§DF-010-public-notices-page.3): the build writes
+     the link at the marker in <body>, in the page's own HTML, on a site that has the page.
+     It steps aside while the deck's last-slide strip, which carries the same link, is up,
+     and on a narrow screen while the cookie bar is open. -->
+<style>
+  .notices-link {
+    position: fixed; z-index: 10;
+    right: max(22px, calc((100% - 1240px) / 2 + 22px));
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    padding: 5px 12px; border-radius: 999px;
+    background: rgba(255, 255, 255, .88); color: #2a1d0c;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .14);
+    font: 500 13px/1.2 "Inter", "Helvetica Neue", Arial, sans-serif;
+    text-decoration: underline; text-underline-offset: 2px;
+  }
+  .notices-link:hover { background: #fff; }
+  .notices-link:focus-visible { outline: 2px solid #9a4831; outline-offset: 2px; }
+  body:has(.legal.on) .notices-link { visibility: hidden; }
+  /* Where the cookie bar reaches the corner, it goes first until the reader answers it. */
+  @media (max-width: 960px) { body:has(.consent) .notices-link { visibility: hidden; } }
+</style>
+  <script type="module" crossorigin src="/assets/index-BMTya5W-.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/format-BHwosrhv.js">
+  <link rel="modulepreload" crossorigin href="/assets/index-client-DiBB4L7_.js">
+  <link rel="modulepreload" crossorigin href="/assets/base-CIG2B0g9.js">
+  <link rel="modulepreload" crossorigin href="/assets/style-DX_tcqit.js">
+  <link rel="modulepreload" crossorigin href="/assets/farmer-DrEGkm0-.js">
+  <link rel="modulepreload" crossorigin href="/assets/home-DAxNP4Ry.js">
+  <link rel="stylesheet" crossorigin href="/assets/base-CaZM-6oY.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-iihFbcSN.css">
+</head>
+<body>
+
+<div id="app"></div>
+</body>
+</html>
